@@ -1,9 +1,15 @@
 {%- assign items = site.data.news | sort: "date" | reverse -%}
 {%- if items.size > 0 -%}
 <section class="news">
-  <h2 class="news__heading">News</h2>
-  <div class="news__grid">
-    {%- for item in items limit: 6 %}
+  <div class="news__header">
+    <h2 class="news__heading">News</h2>
+    <div class="news__nav">
+      <button type="button" class="news__arrow" data-dir="-1" aria-label="Previous news">&#8249;</button>
+      <button type="button" class="news__arrow" data-dir="1" aria-label="Next news">&#8250;</button>
+    </div>
+  </div>
+  <div class="news__track">
+    {%- for item in items limit: 12 %}
     <article class="news-card">
       {%- if item.image %}
       <div class="news-card__img"><img src="{{ item.image | relative_url }}" alt="{{ item.title }}" loading="lazy" style="display:block; width:100%; height:190px; object-fit:cover; max-width:none;{% if item.image_position %} object-position: {{ item.image_position }};{% endif %}"></div>
@@ -18,4 +24,29 @@
     {%- endfor %}
   </div>
 </section>
+<script>
+(function () {
+  var section = document.currentScript.previousElementSibling;
+  var track = section.querySelector('.news__track');
+  var prev = section.querySelector('[data-dir="-1"]');
+  var next = section.querySelector('[data-dir="1"]');
+  function update() {
+    var max = track.scrollWidth - track.clientWidth - 2;
+    prev.disabled = track.scrollLeft <= 2;
+    next.disabled = track.scrollLeft >= max;
+    section.classList.toggle('news--static', max <= 0);
+  }
+  [prev, next].forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var card = track.querySelector('.news-card');
+      var step = card ? card.getBoundingClientRect().width + 20 : track.clientWidth;
+      track.scrollBy({ left: step * Number(btn.dataset.dir), behavior: 'smooth' });
+    });
+  });
+  track.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  window.addEventListener('load', update);
+  update();
+})();
+</script>
 {%- endif -%}

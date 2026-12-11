@@ -1,5 +1,6 @@
 # Publications shown on /publications/
-# To add a paper, copy an entry and edit it. Optional fields: arxiv, ads, press, note.
+# To add a paper, copy an entry and edit it. Optional fields: paper, preprint, arxiv, ads, press, note.
+# Use "preprint" (shows a "Pre-print" button) for papers not yet published in a journal.
 # Your own name in "authors" is highlighted automatically (A. Pedrini).
 
 thesis:
@@ -12,6 +13,13 @@ thesis:
     diva: "https://www.diva-portal.org/smash/record.jsf?pid=diva2%3A2100578"
 
 first_author:
+  - title: "The near infrared SED of young star clusters in the FEAST galaxies: an overview from SLUG"
+    authors: "A. Pedrini, A. Adamo, M. R. Krumholz, A. Bik, D. Calzetti, S. T. Linden, et al."
+    venue: "The Astrophysical Journal (accepted)"
+    year: 2026
+    image: /assets/images/paper4cover.png
+    preprint: https://arxiv.org/abs/2612.16524
+
   - title: "The emerging timescale of young star clusters regulated by cluster stellar mass"
     authors: "A. Pedrini, A. Adamo, D. Calzetti, A. Bik, T. Haworth, et al."
     venue: "Nature Astronomy"
