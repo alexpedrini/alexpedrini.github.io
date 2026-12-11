@@ -3,6 +3,17 @@
 # Fields: date (YYYY-MM-DD), title, text, image.
 # Optional: link, image_position (which part of the photo stays in the crop, e.g. "center 30%" = higher up).
 
+- date: 2026-11-23
+  title: "I attended IAU S411 in Patagonia!"
+  text: >-
+    A beautiful conference on <strong>Star Clusters as Guides to Galaxies</strong>, where I met
+    many familiar faces and new ones! In my talk I highlighted the importance of stochastic
+    sampling of the initial mass function in inferring the physical properties of young star
+    clusters. We even managed to explore a bit of the wonderful mountains and lakes that
+    surround Bariloche!
+  image: /assets/images/bariloche_web.jpg
+  image_position: "center 60%"
+
 - date: 2026-11-05
   title: "I defended my PhD!"
   text: >-
