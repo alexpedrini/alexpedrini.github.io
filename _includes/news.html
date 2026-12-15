@@ -18,7 +18,7 @@
         <p class="news-card__date">{{ item.date | date: "%-d %b %Y" }}</p>
         <h3 class="news-card__title">{{ item.title }}</h3>
         <p class="news-card__text">{{ item.text }}</p>
-        {%- if item.link %}<p><a href="{{ item.link }}" class="btn btn--primary btn--small">Read more</a></p>{% endif %}
+        {%- if item.link %}<p><a href="{{ item.link }}" class="btn btn--primary btn--small" target="_blank" rel="noopener">{{ item.link_label | default: "Read more" }}</a></p>{% endif %}
       </div>
     </article>
     {%- endfor %}

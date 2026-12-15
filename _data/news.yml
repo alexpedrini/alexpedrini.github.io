@@ -1,7 +1,18 @@
 # News shown at the bottom of the home page (newest first, latest 6 shown).
 # To add news, copy an entry to the TOP of the list and edit it.
 # Fields: date (YYYY-MM-DD), title, text, image.
-# Optional: link, image_position (which part of the photo stays in the crop, e.g. "center 30%" = higher up).
+# Optional: link, link_label (button text, default "Read more"), image_position (which part of the photo stays in the crop, e.g. "center 30%" = higher up).
+
+- date: 2026-12-08
+  title: "My new paper is accepted for publication in the Astrophysical Journal!"
+  text: >-
+    In this new FEAST paper I led, we explore how stochastic sampling of the IMF and the
+    inclusion of pre-main-sequence stars affect the inferred physical properties of emerging
+    young star clusters. Check out the paper on arXiv!
+  image: /assets/images/paper4cover.png
+  image_position: "center top"
+  link: https://arxiv.org/abs/2612.16524
+  link_label: "Pre-print"
 
 - date: 2026-11-23
   title: "I attended IAU S411 in Patagonia!"

@@ -24,7 +24,7 @@ feature_row:
     btn_class: "btn--primary"
 ---
 
-On 5 November 2026 I defended my PhD in the Department of Astronomy at Stockholm University, with a thesis titled *"Young star clusters in the act of emerging: a JWST and HST view of stellar feedback and timescales"*. My supervisors were Angela Adamo, Arjan Bik, and Daniela Calzetti. I am currently looking for a postdoctoral position — you can find my CV [here](/cv/).
+On 5 November 2026 I defended my PhD in the Department of Astronomy at Stockholm University, with a thesis titled *"Young star clusters in the act of emerging: a JWST and HST view of stellar feedback and timescales"*. My supervisors were Angela Adamo, Arjan Bik, and Daniela Calzetti. Next spring I will start a new position as a postdoctoral fellow at Heidelberg University (ARI), funded by the Swedish Research Council, where I will join the research group of Kathryn Kreckel. There, I will combine observations from state-of-the-art ground- and space-based facilities (MUSE/VLT, ALMA, JWST, and HST) to investigate how clustered star formation and stellar feedback shape the structure of the interstellar medium in nearby galaxies. I am really looking forward to this new adventure!
 
 I explore the mysteries of how stars form and how they shape their galactic environments.
 My work spans scales from small molecular clouds to entire galaxies, using observations from the largest telescopes in space.
